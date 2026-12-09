@@ -1,6 +1,7 @@
 /* 日后只需修改这个文件中的文字或照片路径，再推送到 GitHub。 */
 window.STUDENT_CARD_CONFIG = {
   academicYear: "2026-2027",
+  academicLabel: "听清楚操作了吗",
   lastName: "LIANG",
   firstName: "Jingtao",
   birthDate: "30/09/2001",

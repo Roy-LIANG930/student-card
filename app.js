@@ -13,6 +13,7 @@
   if (!data) return;
 
   const fields = {
+    "academic-label": data.academicLabel,
     year: data.academicYear,
     "last-name": data.lastName,
     "first-name": data.firstName,
